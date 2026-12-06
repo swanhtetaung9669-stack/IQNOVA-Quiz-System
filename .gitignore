@@ -1,0 +1,6 @@
+/.metadata/
+.env
+*.class
+/OnlineQuiz/bin/
+/OnlineQuiz/hs_err_pid*.log
+/OnlineQuiz/replay_pid*.log
