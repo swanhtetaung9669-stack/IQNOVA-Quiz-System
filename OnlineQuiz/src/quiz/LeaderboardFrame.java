@@ -30,7 +30,8 @@ public class LeaderboardFrame extends JFrame {
 
     public LeaderboardFrame() {
 
-        setTitle("Online Quiz Game - Leaderboard");
+        setTitle("IQNOVA | Leaderboard");
+        IQNOVABranding.applyWindowIcon(this);
         setSize(1000, 750);
         setResizable(true);
         setMinimumSize(new Dimension(900, 650));
@@ -61,15 +62,15 @@ public class LeaderboardFrame extends JFrame {
 
         headerPanel.setOpaque(false);
 
-        JLabel smallTitle = new JLabel("ONLINE QUIZ");
+        JLabel smallTitle = new JLabel("IQNOVA");
 
-        smallTitle.setFont(new Font("Arial", Font.BOLD, 13));
+        smallTitle.setFont(new Font("Inter", Font.BOLD, 13));
         smallTitle.setForeground(SECONDARY_TEXT);
         smallTitle.setAlignmentX(Component.CENTER_ALIGNMENT);
 
         JLabel title = new JLabel("LEADERBOARD");
 
-        title.setFont(new Font("Arial", Font.BOLD, 30));
+        title.setFont(new Font("Inter", Font.BOLD, 30));
         title.setForeground(TEXT);
         title.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -77,7 +78,7 @@ public class LeaderboardFrame extends JFrame {
                 "See how you performed against other players"
         );
 
-        subtitle.setFont(new Font("Arial", Font.PLAIN, 14));
+        subtitle.setFont(new Font("Inter", Font.PLAIN, 14));
         subtitle.setForeground(SECONDARY_TEXT);
         subtitle.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -114,7 +115,7 @@ public class LeaderboardFrame extends JFrame {
 
         JTable table = new JTable(model);
 
-        table.setFont(new Font("Arial", Font.PLAIN, 14));
+        table.setFont(new Font("Inter", Font.PLAIN, 14));
         table.setForeground(TEXT);
         table.setBackground(CARD);
         table.setRowHeight(45);
@@ -129,7 +130,7 @@ public class LeaderboardFrame extends JFrame {
         // =====================================================
 
         table.getTableHeader().setFont(
-                new Font("Arial", Font.BOLD, 13)
+                new Font("Inter", Font.BOLD, 13)
         );
 
         table.getTableHeader().setForeground(TEXT);
@@ -217,7 +218,7 @@ public class LeaderboardFrame extends JFrame {
         JLabel filterLabel = new JLabel("FILTER CATEGORY:");
 
         filterLabel.setFont(
-                new Font("Arial", Font.BOLD, 13)
+                new Font("Inter", Font.BOLD, 13)
         );
 
         filterLabel.setForeground(TEXT);
@@ -229,7 +230,7 @@ public class LeaderboardFrame extends JFrame {
         );
 
         categoryFilter.setFont(
-                new Font("Arial", Font.PLAIN, 13)
+                new Font("Inter", Font.PLAIN, 13)
         );
 
         categoryFilter.setBackground(new Color(51, 65, 85));
@@ -260,7 +261,7 @@ public class LeaderboardFrame extends JFrame {
         );
 
         emptyLabel.setFont(
-                new Font("Arial", Font.PLAIN, 14)
+                new Font("Inter", Font.PLAIN, 14)
         );
 
         emptyLabel.setForeground(SECONDARY_TEXT);
@@ -376,7 +377,7 @@ public class LeaderboardFrame extends JFrame {
         );
 
         closeButton.setFont(
-                new Font("Arial", Font.BOLD, 15)
+                new Font("Inter", Font.BOLD, 15)
         );
 
         closeButton.setForeground(TEXT);
@@ -514,7 +515,7 @@ public static String getHtml() {
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Leaderboard</title>
+<title>IQNOVA | Leaderboard</title>
 
 <style>
 
@@ -527,7 +528,7 @@ public static String getHtml() {
 body {
     min-height: 100vh;
     padding: 30px 16px;
-    font-family: Arial, sans-serif;
+    font-family: Inter, Arial, sans-serif;
     color: #f8fafc;
     background:
         radial-gradient(circle at 15% 10%, #312e81 0%, transparent 35%),
@@ -1210,7 +1211,7 @@ button:active {
 
     <div class="header">
 
-        <div class="small-title">ONLINE QUIZ</div>
+        <div class="small-title">IQNOVA</div>
 
         <h1>LEADERBOARD</h1>
 

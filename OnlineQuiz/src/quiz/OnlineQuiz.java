@@ -17,8 +17,8 @@ public class OnlineQuiz extends JFrame {
     // Colors
     private final Color BACKGROUND = new Color(15, 23, 42);
     private final Color CARD = new Color(15, 23, 42);
-    private final Color BUTTON = new Color(99, 102, 241);
-    private final Color BUTTON_HOVER = new Color(79, 82, 220);
+    private final Color BUTTON = new Color(8, 145, 178);
+    private final Color BUTTON_HOVER = new Color(14, 116, 144);
     private final Color TEXT = new Color(248, 250, 252);
     private final Color SECONDARY_TEXT =
             new Color(148, 163, 184);
@@ -68,7 +68,8 @@ public class OnlineQuiz extends JFrame {
         }
 
         // FRAME
-        setTitle("Online Quiz Game");
+        setTitle("IQNOVA");
+        IQNOVABranding.applyWindowIcon(this);
 
         setSize(600, 500);
 
@@ -107,12 +108,12 @@ public class OnlineQuiz extends JFrame {
 
         // Small label
         JLabel smallTitle = new JLabel(
-                "WELCOME TO"
+                "WELCOME TO IQNOVA"
         );
 
         smallTitle.setFont(
                 new Font(
-                        "Arial",
+                        "Inter",
                         Font.BOLD,
                         14
                 )
@@ -126,12 +127,12 @@ public class OnlineQuiz extends JFrame {
 
         // Main title
         JLabel title = new JLabel(
-                "ONLINE QUIZ"
+                "IQNOVA"
         );
 
         title.setFont(
                 new Font(
-                        "Arial",
+                        "Inter",
                         Font.BOLD,
                         34
                 )
@@ -150,7 +151,7 @@ public class OnlineQuiz extends JFrame {
 
         subtitle.setFont(
                 new Font(
-                        "Arial",
+                        "Inter",
                         Font.PLAIN,
                         14
                 )
@@ -235,12 +236,12 @@ public class OnlineQuiz extends JFrame {
 
         // FOOTER
         JLabel footer = new JLabel(
-                "Online Quiz Game"
+                "IQNOVA"
         );
 
         footer.setFont(
                 new Font(
-                        "Arial",
+                        "Inter",
                         Font.PLAIN,
                         12
                 )
@@ -384,9 +385,9 @@ public class OnlineQuiz extends JFrame {
 
         JOptionPane.showMessageDialog(
                 null,
-                "The Quiz Server has been stopped.\n\n"
-                + "Your Quiz Application will now close.",
-                "Server Disconnected",
+                "The IQNOVA quiz server has been stopped.\n\n"
+                + "IQNOVA will now close.",
+                "IQNOVA | Server Disconnected",
                 JOptionPane.WARNING_MESSAGE
         );
 
@@ -426,7 +427,7 @@ public class OnlineQuiz extends JFrame {
 
         button.setFont(
                 new Font(
-                        "Arial",
+                        "Inter",
                         Font.BOLD,
                         16
                 )
@@ -497,7 +498,7 @@ public static String getHtml() {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Online Quiz</title>
+<title>IQNOVA</title>
 
 <style>
 
@@ -509,7 +510,7 @@ public static String getHtml() {
 
 body {
     min-height: 100vh;
-    font-family: Arial, sans-serif;
+    font-family: Inter, Arial, sans-serif;
     background: #0b1120;
     color: #f8fafc;
     display: flex;
@@ -727,7 +728,7 @@ header {
 
     text-align: center;
 
-    padding: 75px 20px 25px;
+    padding: 48px 20px 28px;
 
     position: relative;
     z-index: 1;
@@ -735,26 +736,80 @@ header {
     animation: fadeDown 0.9s ease both;
 }
 
-.welcome {
+header::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    width: min(520px, 92vw);
+    height: 210px;
+    transform: translateX(-50%);
+    background: radial-gradient(
+        ellipse,
+        rgba(8, 145, 178, 0.15),
+        rgba(99, 102, 241, 0.08) 48%,
+        transparent 74%
+    );
+    filter: blur(12px);
+    pointer-events: none;
+    z-index: -1;
+}
 
-    color: #a5b4fc;
+header::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: min(460px, 78vw);
+    height: 1px;
+    transform: translateX(-50%);
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(34, 211, 238, 0.42),
+        rgba(129, 140, 248, 0.48),
+        transparent
+    );
+}
 
-    font-size: 13px;
-    font-weight: bold;
+.iqnova-brand {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 15px;
 
-    letter-spacing: 6px;
+    border: 1px solid rgba(18, 217, 232, 0.28);
+    border-radius: 18px;
 
-    margin-bottom: 18px;
+    background: #08031F;
+
+    box-shadow:
+        0 8px 26px rgba(0, 0, 0, 0.25),
+        0 0 24px rgba(18, 217, 232, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.iqnova-brand img {
+    display: block;
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
 }
 
 h1 {
 
-    font-size: clamp(38px, 8vw, 65px);
+    font-size: clamp(42px, 8vw, 64px);
 
     font-weight: 900;
-    letter-spacing: 2px;
+    letter-spacing: 0.04em;
 
-    margin-bottom: 18px;
+    margin-bottom: 10px;
+    color: transparent;
+    background: linear-gradient(105deg, #f8fafc 10%, #67e8f9 52%, #a5b4fc 92%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    text-shadow: 0 8px 34px rgba(8, 145, 178, 0.12);
 }
 
 .highlight {
@@ -806,7 +861,7 @@ h1 {
     border: 1px solid transparent;
     border-radius: 7px;
     color: #a5b4fc;
-    font: 700 12px Arial, sans-serif;
+    font: 700 12px Inter, Arial, sans-serif;
     line-height: 18px;
     transition:
         background 0.18s ease,
@@ -816,7 +871,7 @@ h1 {
 }
 
 #languageToggle .language-option {
-    font-family: Arial, sans-serif !important;
+    font-family: Inter, Arial, sans-serif !important;
 }
 
 .language-option:hover {
@@ -961,8 +1016,8 @@ button {
 
     background: linear-gradient(
         120deg,
-        #6366f1,
-        #7c3aed
+        #0891b2,
+        #6366f1
     );
 
     color: white;
@@ -1006,21 +1061,6 @@ button:active {
 
 .multiplayer-btn:hover {
     box-shadow: 0 10px 25px rgba(37,99,235,0.3);
-}
-
-.custom-ai-btn {
-
-    margin-top: 12px;
-
-    background: linear-gradient(
-        120deg,
-        #7c3aed,
-        #4f46e5
-    );
-}
-
-.custom-ai-btn:hover {
-    box-shadow: 0 10px 25px rgba(124,58,237,0.3);
 }
 
 /* =====================================
@@ -1184,15 +1224,11 @@ footer {
 @media (max-width: 480px) {
 
     header {
-        padding: 55px 18px 15px;
+        padding: 38px 18px 22px;
     }
 
     h1 {
         font-size: 39px;
-    }
-
-    .welcome {
-        letter-spacing: 4px;
     }
 
     .subtitle {
@@ -1277,10 +1313,12 @@ footer {
 
 <header>
 
-    <div class="welcome">WELCOME TO</div>
+    <div class="iqnova-brand">
+        <img src="/assets/images/iqnova-logo.jpg" alt="IQNOVA logo">
+    </div>
 
     <h1>
-        ONLINE <span class="highlight">QUIZ</span>
+        IQNOVA
     </h1>
 
     <p class="subtitle">
@@ -1324,8 +1362,6 @@ footer {
 
         </button>
 
-        <!-- Custom AI button can be enabled later. -->
-
     </section>
 
     <button
@@ -1358,7 +1394,7 @@ footer {
 </main>
 
 <footer>
-    Online Quiz Game · Challenge Your Mind
+    IQNOVA · Think Beyond. Play Smarter.
 </footer>
 
 <script>

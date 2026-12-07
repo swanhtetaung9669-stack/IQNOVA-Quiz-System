@@ -15,7 +15,7 @@ public class MultiplayerFrame {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Multiplayer Quiz</title>
+<title>IQNOVA | Multiplayer</title>
 
 <style>
 
@@ -732,7 +732,7 @@ button:disabled {
     </button>
 
     <div class="footer">
-        Online Quiz System | Multiplayer Mode
+        IQNOVA | Multiplayer Mode
     </div>
 
 </div>

@@ -11,7 +11,7 @@ public class CustomAIResultFrame {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Custom AI Quiz Result</title>
+<title>IQNOVA | Custom AI Quiz Result</title>
 
 <style>
 

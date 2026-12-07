@@ -346,6 +346,13 @@ private static class CustomAIQuizSession {
                 case "/custom-ai-result":
                     sendHtml(exchange, CustomAIResultFrame.getHtml());
                     break;    
+
+                case "/assets/images/iqnova-logo.jpg":
+                    sendImage(
+                            exchange,
+                            "/assets/images/iqnova-logo.jpg",
+                            "image/jpeg");
+                    break;
                 
                 default:
                     sendJson(exchange, 404,
@@ -3123,7 +3130,6 @@ private static void handleCustomAINext(HttpExchange exchange)
     ) throws IOException {
 
         html = LanguageSupport.injectInto(html);
-
         byte[] response =
                 html.getBytes(StandardCharsets.UTF_8);
 
@@ -3141,6 +3147,37 @@ private static void handleCustomAINext(HttpExchange exchange)
 
         try (OutputStream output = exchange.getResponseBody()) {
             output.write(response);
+        }
+    }
+
+    private static void sendImage(
+            HttpExchange exchange,
+            String resourcePath,
+            String contentType
+    ) throws IOException {
+
+        if (!isMethod(exchange, "GET")) {
+            sendJson(exchange, 405, "{\"error\":\"GET required.\"}");
+            return;
+        }
+
+        try (InputStream input =
+                     Server.class.getResourceAsStream(resourcePath)) {
+            if (input == null) {
+                sendJson(exchange, 404, "{\"error\":\"Asset not found.\"}");
+                return;
+            }
+
+            byte[] response = input.readAllBytes();
+            exchange.getResponseHeaders().set("Content-Type", contentType);
+            exchange.getResponseHeaders().set(
+                    "Cache-Control", "public, max-age=3600");
+            exchange.getResponseHeaders().set("X-Content-Type-Options", "nosniff");
+            exchange.sendResponseHeaders(200, response.length);
+
+            try (OutputStream output = exchange.getResponseBody()) {
+                output.write(response);
+            }
         }
     }
 

@@ -11,7 +11,7 @@ public class CustomAIQuizFrame {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Custom AI Quiz</title>
+<title>IQNOVA | Custom AI Quiz</title>
 
 <style>
 

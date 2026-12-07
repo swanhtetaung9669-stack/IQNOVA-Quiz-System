@@ -49,7 +49,8 @@ public class ResultFrame extends JFrame {
         // FRAME
         // =====================================================
 
-        setTitle("Online Quiz Game - Result");
+        setTitle("IQNOVA | Result");
+        IQNOVABranding.applyWindowIcon(this);
         setSize(650, 620);
 
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
@@ -80,14 +81,14 @@ public class ResultFrame extends JFrame {
 
         JLabel title = new JLabel("CHALLENGE COMPLETED");
 
-        title.setFont(new Font("Arial", Font.BOLD, 26));
+        title.setFont(new Font("Inter", Font.BOLD, 26));
         title.setForeground(WHITE);
 
         JLabel subtitle = new JLabel(
                 "Here is your final result"
         );
 
-        subtitle.setFont(new Font("Arial", Font.PLAIN, 14));
+        subtitle.setFont(new Font("Inter", Font.PLAIN, 14));
         subtitle.setForeground(GRAY);
 
         JPanel titlePanel = new JPanel();
@@ -150,7 +151,7 @@ public class ResultFrame extends JFrame {
 
         JLabel scoreLabel = new JLabel("YOUR SCORE");
 
-        scoreLabel.setFont(new Font("Arial", Font.BOLD, 14));
+        scoreLabel.setFont(new Font("Inter", Font.BOLD, 14));
         scoreLabel.setForeground(PURPLE_LIGHT);
         scoreLabel.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -160,7 +161,7 @@ public class ResultFrame extends JFrame {
                 score + " / " + totalQuestions
         );
 
-        lblScore.setFont(new Font("Arial", Font.BOLD, 48));
+        lblScore.setFont(new Font("Inter", Font.BOLD, 48));
         lblScore.setForeground(WHITE);
         lblScore.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -168,7 +169,7 @@ public class ResultFrame extends JFrame {
 
         JLabel message = new JLabel(getMessage(percentage));
 
-        message.setFont(new Font("Arial", Font.BOLD, 18));
+        message.setFont(new Font("Inter", Font.BOLD, 18));
         message.setForeground(WHITE);
         message.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -213,7 +214,7 @@ public class ResultFrame extends JFrame {
                 percentage + "% correct answers"
         );
 
-        info.setFont(new Font("Arial", Font.PLAIN, 14));
+        info.setFont(new Font("Inter", Font.PLAIN, 14));
         info.setForeground(GRAY);
         info.setAlignmentX(Component.CENTER_ALIGNMENT);
 
@@ -292,7 +293,7 @@ public class ResultFrame extends JFrame {
 
         JButton home = new JButton("Back to Home");
 
-        home.setFont(new Font("Arial", Font.BOLD, 16));
+        home.setFont(new Font("Inter", Font.BOLD, 16));
 
         home.setForeground(Color.WHITE);
         home.setBackground(PURPLE);
@@ -370,12 +371,12 @@ public class ResultFrame extends JFrame {
 
         JLabel lblTitle = new JLabel(label);
 
-        lblTitle.setFont(new Font("Arial", Font.BOLD, 10));
+        lblTitle.setFont(new Font("Inter", Font.BOLD, 10));
         lblTitle.setForeground(GRAY);
 
         JLabel lblValue = new JLabel(value);
 
-        lblValue.setFont(new Font("Arial", Font.BOLD, 13));
+        lblValue.setFont(new Font("Inter", Font.BOLD, 13));
         lblValue.setForeground(WHITE);
 
         item.add(lblTitle);
@@ -430,7 +431,7 @@ public static String getHtml() {
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quiz Result</title>
+<title>IQNOVA | Quiz Result</title>
 
 <style>
 
@@ -443,7 +444,7 @@ public static String getHtml() {
 body {
     min-height: 100vh;
     padding: 35px 16px;
-    font-family: Arial, sans-serif;
+    font-family: Inter, Arial, sans-serif;
     color: #f8fafc;
     background:
         radial-gradient(circle at 15% 15%, rgba(99,102,241,.17), transparent 35%),

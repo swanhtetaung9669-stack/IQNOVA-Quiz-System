@@ -24,17 +24,18 @@ public class LeaderboardManagementFrame extends JFrame {
 
     private static final Color BG = new Color(15, 23, 42);
     private static final Color PANEL = new Color(30, 41, 59);
-    private static final Color ACCENT = new Color(59, 130, 246);
+    private static final Color ACCENT = new Color(8, 145, 178);
     private static final Color TEXT = new Color(226, 232, 240);
     private static final Color MUTED = new Color(148, 163, 184);
     private static final Font TABLE_FONT =
-            new Font("Segoe UI", Font.PLAIN, 14);
+            new Font("Inter", Font.PLAIN, 14);
     private static final Font MYANMAR_TABLE_FONT =
-            findMyanmarFont();
+            IQNOVABranding.getMyanmarFont(Font.PLAIN, 14);
 
     public LeaderboardManagementFrame() {
 
-        setTitle("Leaderboard Management");
+        setTitle("IQNOVA | Leaderboard Management");
+        IQNOVABranding.applyWindowIcon(this);
         setSize(1050, 650);
         setMinimumSize(new Dimension(850, 500));
         setLocationRelativeTo(null);
@@ -63,13 +64,13 @@ public class LeaderboardManagementFrame extends JFrame {
         );
 
         JLabel title = new JLabel("LEADERBOARD");
-        title.setFont(new Font("Segoe UI", Font.BOLD, 26));
+        title.setFont(new Font("Inter", Font.BOLD, 26));
         title.setForeground(TEXT);
 
         JLabel subtitle = new JLabel(
                 "View player scores and quiz performance"
         );
-        subtitle.setFont(new Font("Segoe UI", Font.PLAIN, 13));
+        subtitle.setFont(new Font("Inter", Font.PLAIN, 13));
         subtitle.setForeground(MUTED);
 
         JPanel textPanel = new JPanel();
@@ -117,7 +118,7 @@ public class LeaderboardManagementFrame extends JFrame {
         leaderboardTable = new JTable(tableModel);
 
         leaderboardTable.setFont(
-                new Font("Segoe UI", Font.PLAIN, 14)
+                new Font("Inter", Font.PLAIN, 14)
         );
 
         leaderboardTable.setForeground(TEXT);
@@ -135,7 +136,7 @@ public class LeaderboardManagementFrame extends JFrame {
         leaderboardTable.setFillsViewportHeight(true);
 
         leaderboardTable.getTableHeader().setFont(
-                new Font("Segoe UI", Font.BOLD, 12)
+                new Font("Inter", Font.BOLD, 12)
         );
 
         leaderboardTable.getTableHeader().setForeground(TEXT);
@@ -234,10 +235,10 @@ public class LeaderboardManagementFrame extends JFrame {
 
         JLabel categoryLabel = new JLabel("Filter by category");
         categoryLabel.setForeground(TEXT);
-        categoryLabel.setFont(new Font("Segoe UI", Font.BOLD, 12));
+        categoryLabel.setFont(new Font("Inter", Font.BOLD, 12));
 
         categoryFilter = new JComboBox<>();
-        categoryFilter.setFont(new Font("Segoe UI", Font.PLAIN, 13));
+        categoryFilter.setFont(new Font("Inter", Font.PLAIN, 13));
         categoryFilter.setBackground(new Color(51, 65, 85));
         categoryFilter.setForeground(TEXT);
         categoryFilter.addItem("All categories");
@@ -277,14 +278,14 @@ public class LeaderboardManagementFrame extends JFrame {
 
         statusLabel = new JLabel("Ready");
         statusLabel.setFont(
-                new Font("Segoe UI", Font.PLAIN, 12)
+                new Font("Inter", Font.PLAIN, 12)
         );
         statusLabel.setForeground(MUTED);
 
         refreshButton = new JButton("REFRESH");
 
         refreshButton.setFont(
-                new Font("Segoe UI", Font.BOLD, 13)
+                new Font("Inter", Font.BOLD, 13)
         );
 
         refreshButton.setForeground(Color.WHITE);
@@ -483,28 +484,6 @@ public class LeaderboardManagementFrame extends JFrame {
         statusLabel.setText(
                 "Showing " + tableSorter.getViewRowCount()
                         + " of " + tableModel.getRowCount() + " players");
-    }
-
-    private static Font findMyanmarFont() {
-
-        String[] preferredFonts = {
-                "Noto Serif Myanmar",
-                "Myanmar Text",
-                "Noto Sans Myanmar"
-        };
-        String[] availableFonts = GraphicsEnvironment
-                .getLocalGraphicsEnvironment()
-                .getAvailableFontFamilyNames();
-
-        for (String preferredFont : preferredFonts) {
-            for (String availableFont : availableFonts) {
-                if (preferredFont.equalsIgnoreCase(availableFont)) {
-                    return new Font(availableFont, Font.PLAIN, 14);
-                }
-            }
-        }
-
-        return new Font(Font.DIALOG, Font.PLAIN, 14);
     }
 
     private static boolean containsMyanmar(Object value) {

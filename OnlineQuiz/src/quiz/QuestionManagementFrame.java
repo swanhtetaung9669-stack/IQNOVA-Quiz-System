@@ -21,7 +21,7 @@ public class QuestionManagementFrame extends JFrame {
     private final Color PANEL = new Color(29, 35, 52);
     private final Color FIELD = new Color(40, 47, 67);
     private final Color TEXT = new Color(235, 239, 248);
-    private final Color ACCENT = new Color(85, 130, 255);
+    private final Color ACCENT = new Color(8, 145, 178);
 
     private JTable questionTable;
     private DefaultTableModel tableModel;
@@ -52,7 +52,8 @@ public class QuestionManagementFrame extends JFrame {
 
     public QuestionManagementFrame() {
 
-        setTitle("Question Management");
+        setTitle("IQNOVA | Question Management");
+        IQNOVABranding.applyWindowIcon(this);
         setSize(1240, 800);
         setMinimumSize(new Dimension(1000, 680));
         setLocationRelativeTo(null);
@@ -74,12 +75,12 @@ public class QuestionManagementFrame extends JFrame {
         header.setBorder(BorderFactory.createEmptyBorder(20, 25, 5, 25));
 
         JLabel title = new JLabel("Question Management");
-        title.setFont(new Font("Segoe UI", Font.BOLD, 25));
+        title.setFont(new Font("Inter", Font.BOLD, 25));
         title.setForeground(TEXT);
 
         JLabel subtitle = new JLabel(
                 "Create, translate, organize, and update your quiz questions.");
-        subtitle.setFont(new Font("Segoe UI", Font.PLAIN, 13));
+        subtitle.setFont(new Font("Inter", Font.PLAIN, 13));
         subtitle.setForeground(new Color(155, 165, 185));
 
         JPanel labels = new JPanel(new GridLayout(2, 1, 0, 5));
@@ -127,7 +128,7 @@ public class QuestionManagementFrame extends JFrame {
         questionTable.setForeground(TEXT);
         questionTable.setSelectionBackground(ACCENT);
         questionTable.setSelectionForeground(Color.WHITE);
-        questionTable.setFont(new Font("Segoe UI", Font.PLAIN, 12));
+        questionTable.setFont(new Font("Inter", Font.PLAIN, 12));
         questionTable.setRowHeight(32);
         questionTable.setGridColor(new Color(65, 73, 95));
         questionTable.setShowVerticalLines(false);
@@ -139,7 +140,7 @@ public class QuestionManagementFrame extends JFrame {
                 new Color(48, 58, 82));
         questionTable.getTableHeader().setForeground(TEXT);
         questionTable.getTableHeader().setFont(
-                new Font("Segoe UI", Font.BOLD, 12));
+                new Font("Inter", Font.BOLD, 12));
         questionTable.getTableHeader().setReorderingAllowed(false);
 
         questionTable.getColumnModel().getColumn(0).setPreferredWidth(40);
@@ -198,7 +199,7 @@ public class QuestionManagementFrame extends JFrame {
 
         JLabel searchLabel = new JLabel("Search");
         searchLabel.setForeground(new Color(190, 198, 215));
-        searchLabel.setFont(new Font("Segoe UI", Font.BOLD, 12));
+        searchLabel.setFont(new Font("Inter", Font.BOLD, 12));
         searchToolbar.add(searchLabel, BorderLayout.WEST);
         searchToolbar.add(searchField, BorderLayout.CENTER);
         searchToolbar.add(refreshButton, BorderLayout.EAST);
@@ -207,7 +208,7 @@ public class QuestionManagementFrame extends JFrame {
         categoryToolbar.setOpaque(false);
         JLabel categoryLabel = new JLabel("Category");
         categoryLabel.setForeground(new Color(190, 198, 215));
-        categoryLabel.setFont(new Font("Segoe UI", Font.BOLD, 12));
+        categoryLabel.setFont(new Font("Inter", Font.BOLD, 12));
         categoryFilterCombo = new JComboBox<>();
         styleCombo(categoryFilterCombo);
         categoryFilterCombo.addItem(ALL_CATEGORIES);
@@ -221,7 +222,7 @@ public class QuestionManagementFrame extends JFrame {
 
         questionCountLabel = new JLabel("Loading questions...");
         questionCountLabel.setForeground(new Color(155, 165, 185));
-        questionCountLabel.setFont(new Font("Segoe UI", Font.PLAIN, 12));
+        questionCountLabel.setFont(new Font("Inter", Font.PLAIN, 12));
 
         JPanel countPanel = new JPanel(new BorderLayout());
         countPanel.setOpaque(false);
@@ -244,7 +245,7 @@ public class QuestionManagementFrame extends JFrame {
         JPanel panel = createPanel("Question editor");
 
         JTabbedPane languageTabs = new JTabbedPane();
-        languageTabs.setFont(new Font("Segoe UI", Font.BOLD, 12));
+        languageTabs.setFont(new Font("Inter", Font.BOLD, 12));
         languageTabs.addTab("English", createLanguageFields(false));
         languageTabs.addTab("Myanmar", createLanguageFields(true));
 
@@ -274,7 +275,7 @@ public class QuestionManagementFrame extends JFrame {
 
         formModeLabel = new JLabel("New question");
         formModeLabel.setForeground(new Color(155, 165, 185));
-        formModeLabel.setFont(new Font("Segoe UI", Font.PLAIN, 12));
+        formModeLabel.setFont(new Font("Inter", Font.PLAIN, 12));
 
         JPanel formFooter = new JPanel(new BorderLayout(0, 10));
         formFooter.setOpaque(false);
@@ -298,7 +299,7 @@ public class QuestionManagementFrame extends JFrame {
                 ? "Enter the Myanmar question, choices, and category."
                 : "Enter the question and answers shown in English.");
         hint.setForeground(new Color(155, 165, 185));
-        hint.setFont(new Font("Segoe UI", Font.PLAIN, 12));
+        hint.setFont(new Font("Inter", Font.PLAIN, 12));
         hint.setAlignmentX(Component.LEFT_ALIGNMENT);
         fields.add(hint);
         fields.add(Box.createVerticalStrut(14));
@@ -306,10 +307,9 @@ public class QuestionManagementFrame extends JFrame {
         JTextArea question = new JTextArea(4, 20);
         question.setLineWrap(true);
         question.setWrapStyleWord(true);
-        question.setFont(new Font(
-                myanmar ? "Noto Serif Myanmar" : "Segoe UI",
-                Font.PLAIN,
-                13));
+        question.setFont(myanmar
+                ? IQNOVABranding.getMyanmarFont(Font.PLAIN, 13)
+                : new Font("Inter", Font.PLAIN, 13));
         question.setBackground(FIELD);
         question.setForeground(TEXT);
         question.setCaretColor(Color.WHITE);
@@ -371,7 +371,7 @@ public class QuestionManagementFrame extends JFrame {
         JLabel help = new JLabel(
                 "Tip: Use both tabs for bilingual questions; Myanmar-only entries are supported.");
         help.setForeground(new Color(155, 165, 185));
-        help.setFont(new Font("Segoe UI", Font.PLAIN, 12));
+        help.setFont(new Font("Inter", Font.PLAIN, 12));
 
         saveButton = createButton("Add question", ACCENT);
         saveButton.setPreferredSize(new Dimension(155, 42));
@@ -407,7 +407,7 @@ public class QuestionManagementFrame extends JFrame {
 
         JLabel heading = new JLabel(title);
         heading.setForeground(TEXT);
-        heading.setFont(new Font("Segoe UI", Font.BOLD, 16));
+        heading.setFont(new Font("Inter", Font.BOLD, 16));
         panel.add(heading, BorderLayout.NORTH);
 
         return panel;
@@ -417,7 +417,7 @@ public class QuestionManagementFrame extends JFrame {
 
         JLabel title = new JLabel(label);
         title.setForeground(TEXT);
-        title.setFont(new Font("Segoe UI", Font.BOLD, 12));
+        title.setFont(new Font("Inter", Font.BOLD, 12));
         title.setAlignmentX(Component.LEFT_ALIGNMENT);
 
         field.setMaximumSize(
@@ -444,10 +444,9 @@ public class QuestionManagementFrame extends JFrame {
         field.setBackground(FIELD);
         field.setForeground(TEXT);
         field.setCaretColor(Color.WHITE);
-        field.setFont(new Font(
-                myanmar ? "Noto Serif Myanmar" : "Segoe UI",
-                Font.PLAIN,
-                13));
+        field.setFont(myanmar
+                ? IQNOVABranding.getMyanmarFont(Font.PLAIN, 13)
+                : new Font("Inter", Font.PLAIN, 13));
         field.setBorder(BorderFactory.createCompoundBorder(
                 BorderFactory.createLineBorder(
                         new Color(65, 75, 100)),
@@ -460,14 +459,14 @@ public class QuestionManagementFrame extends JFrame {
 
         combo.setBackground(FIELD);
         combo.setForeground(TEXT);
-        combo.setFont(new Font("Segoe UI", Font.PLAIN, 13));
+        combo.setFont(new Font("Inter", Font.PLAIN, 13));
     }
 
     private JButton createButton(String text, Color color) {
 
         JButton button = new JButton(text);
 
-        button.setFont(new Font("Segoe UI", Font.BOLD, 12));
+        button.setFont(new Font("Inter", Font.BOLD, 12));
         button.setForeground(Color.WHITE);
         button.setBackground(color);
         button.setFocusPainted(false);

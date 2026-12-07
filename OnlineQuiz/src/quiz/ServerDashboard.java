@@ -49,7 +49,7 @@ public class ServerDashboard extends JFrame {
             new Color(239, 68, 68);
 
     private final Color BLUE =
-            new Color(59, 130, 246);
+            new Color(8, 145, 178);
 
     private final Color PURPLE =
             new Color(139, 92, 246);
@@ -72,7 +72,8 @@ public class ServerDashboard extends JFrame {
 
         instance = this;
 
-        setTitle("Online Quiz - Server Dashboard");
+        setTitle("IQNOVA | Server Dashboard");
+        IQNOVABranding.applyWindowIcon(this);
 
         setSize(1150, 760);
 
@@ -200,10 +201,10 @@ public class ServerDashboard extends JFrame {
 
 
         JLabel title = new JLabel(
-                "ONLINE QUIZ SERVER");
+                "IQNOVA SERVER");
 
         title.setFont(
-                new Font("Arial", Font.BOLD, 28));
+                new Font("Inter", Font.BOLD, 28));
 
         title.setForeground(TEXT);
 
@@ -212,7 +213,7 @@ public class ServerDashboard extends JFrame {
                 "Server Management Dashboard");
 
         subtitle.setFont(
-                new Font("Arial", Font.PLAIN, 13));
+                new Font("Inter", Font.PLAIN, 13));
 
         subtitle.setForeground(MUTED);
 
@@ -242,7 +243,7 @@ public class ServerDashboard extends JFrame {
         indicator = new JLabel("●");
 
         indicator.setFont(
-                new Font("Arial", Font.BOLD, 14));
+                new Font("Inter", Font.BOLD, 14));
 
         indicator.setForeground(MUTED);
 
@@ -251,7 +252,7 @@ public class ServerDashboard extends JFrame {
                 "SERVER OFFLINE");
 
         headerServerStatus.setFont(
-                new Font("Arial", Font.BOLD, 11));
+                new Font("Inter", Font.BOLD, 11));
 
         headerServerStatus.setForeground(MUTED);
 
@@ -340,7 +341,7 @@ public class ServerDashboard extends JFrame {
         JLabel label = new JLabel(value);
 
         label.setFont(
-                new Font("Arial", Font.BOLD, fontSize));
+                new Font("Inter", Font.BOLD, fontSize));
 
         label.setForeground(Color.WHITE);
 
@@ -372,7 +373,7 @@ public class ServerDashboard extends JFrame {
         JLabel heading = new JLabel(title);
 
         heading.setFont(
-                new Font("Arial", Font.BOLD, 11));
+                new Font("Inter", Font.BOLD, 11));
 
         heading.setForeground(MUTED);
 
@@ -380,7 +381,7 @@ public class ServerDashboard extends JFrame {
         JLabel desc = new JLabel(description);
 
         desc.setFont(
-                new Font("Arial", Font.PLAIN, 11));
+                new Font("Inter", Font.PLAIN, 11));
 
         desc.setForeground(MUTED);
 
@@ -565,7 +566,7 @@ public class ServerDashboard extends JFrame {
         titleLabel.setForeground(TEXT);
 
         titleLabel.setFont(
-                new Font("Arial", Font.BOLD, 15));
+                new Font("Inter", Font.BOLD, 15));
 
 
         JLabel subtitleLabel = new JLabel(subtitle);
@@ -573,7 +574,7 @@ public class ServerDashboard extends JFrame {
         subtitleLabel.setForeground(MUTED);
 
         subtitleLabel.setFont(
-                new Font("Arial", Font.PLAIN, 11));
+                new Font("Inter", Font.PLAIN, 11));
 
 
         heading.add(titleLabel);
@@ -606,7 +607,7 @@ public class ServerDashboard extends JFrame {
         button.setForeground(Color.WHITE);
 
         button.setFont(
-                new Font("Arial", Font.BOLD, 12));
+                new Font("Inter", Font.BOLD, 12));
 
         button.setFocusPainted(false);
 

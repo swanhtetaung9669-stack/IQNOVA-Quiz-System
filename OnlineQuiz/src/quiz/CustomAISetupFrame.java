@@ -15,7 +15,7 @@ public class CustomAISetupFrame {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Custom Quiz Studio</title>
+<title>IQNOVA | Custom Quiz Studio</title>
 
 <style>
 

@@ -23,7 +23,6 @@ public final class LanguageSupport {
 (function() {
     const languageKey = "onlineQuizLanguage";
     const translations = {
-        "WELCOME TO": "ကြိုဆိုပါတယ်",
         "Test your knowledge! Challenge yourself! Have fun!": "သင့်အသိပညာကို စမ်းသပ်ပြီး စိန်ခေါ်မှုကို ပျော်ရွှင်စွာ ရင်ဆိုင်လိုက်ပါ။",
         "Ready for the Challenge?": "စိန်ခေါ်မှုအတွက် အသင့်ဖြစ်ပြီလား။",
         "Explore different categories, answer exciting questions, and see how well you perform!": "အမျိုးအစားအမျိုးမျိုးကို ရွေးချယ်၊ စိတ်ဝင်စားဖွယ်မေးခွန်းများကို ဖြေဆိုပြီး သင့်ရလဒ်ကို ကြည့်ရှုပါ။",
@@ -33,7 +32,7 @@ public final class LanguageSupport {
         "Test Knowledge": "အသိပညာစမ်းသပ်ရန်",
         "Beat the Timer": "အချိန်မကုန်မီ ဖြေဆိုရန်",
         "Earn Your Rank": "အဆင့်ရယူရန်",
-        "Online Quiz Game · Challenge Your Mind": "Online Quiz Game · သင့်ဉာဏ်ရည်ကို စိန်ခေါ်လိုက်ပါ",
+        "IQNOVA · Think Beyond. Play Smarter.": "IQNOVA · အတွေးကို ကျော်လွန်ပါ။ ပိုမိုထက်မြက်စွာ ကစားပါ။",
         "Choose Your Challenge!": "သင့်စိန်ခေါ်မှုကို ရွေးချယ်ပါ။",
         "Choose Your": "သင့်",
         "Challenge!": "စိန်ခေါ်မှုကို ရွေးချယ်ပါ!",
@@ -48,7 +47,7 @@ public final class LanguageSupport {
         "Your performance summary": "သင့်ရလဒ်အကျဉ်းချုပ်",
         "FILTER CATEGORY": "အမျိုးအစားစစ်ထုတ်ရန်",
         "No players found in this category.": "ဤအမျိုးအစားတွင် ကစားသူမတွေ့ပါ။",
-        "Online Quiz System | Multiplayer Mode": "Online Quiz System | အများနှင့်ကစားသည့်စနစ်",
+        "IQNOVA | Multiplayer Mode": "IQNOVA | အများနှင့်ကစားသည့်စနစ်",
         "Enter your name and prepare to beat the clock!": "သင့်အမည်ကို ရိုက်ထည့်ပြီး အချိန်မကုန်မီ ဖြေဆိုရန် အသင့်ပြင်ပါ။",
         "PLAYER NAME": "ကစားသူအမည်",
         "SELECT CATEGORY": "အမျိုးအစားရွေးပါ",
@@ -124,7 +123,6 @@ public final class LanguageSupport {
         "RANK": "အဆင့်",
         "No leaderboard data available.": "အမှတ်စာရင်းအချက်အလက် မရှိပါ။",
         "Cannot load leaderboard. Please check the server connection.": "အမှတ်စာရင်းကို ဖွင့်မရပါ။ ဆာဗာချိတ်ဆက်မှုကို စစ်ဆေးပါ။",
-        "MULTIPLAYER MODE": "အများနှင့်ကစားသည့်စနစ်",
         "Multiplayer Quiz": "အများနှင့်ကစားသည့် ဉာဏ်စမ်း",
         "Challenge your friends, test your knowledge, and compete together!": "သူငယ်ချင်းများနှင့်အတူ အသိပညာကို စမ်းသပ်ပြီး ယှဉ်ပြိုင်လိုက်ပါ။",
         "Compete with your friends and prove your knowledge!": "သူငယ်ချင်းများနှင့် ယှဉ်ပြိုင်ပြီး သင့်အသိပညာကို ပြသပါ။",
@@ -343,15 +341,17 @@ public final class LanguageSupport {
     };
 
     const titleTranslations = {
-        "Player Setup - Online Quiz": "ကစားသူပြင်ဆင်မှု - Online Quiz",
-        "Quiz Result": "ဉာဏ်စမ်းရလဒ်",
-        "Leaderboard": "အမှတ်စာရင်း",
-        "Multiplayer Quiz": "အများနှင့်ကစားသည့် ဉာဏ်စမ်း",
-        "Multiplayer Results": "အများကစားရလဒ်များ",
-        "Multiplayer Waiting Room": "အများကစား စောင့်ဆိုင်းခန်း",
-        "Custom Quiz Studio": "စိတ်ကြိုက်ဉာဏ်စမ်းဖန်တီးရန်",
-        "Custom AI Quiz": "စိတ်ကြိုက် AI ဉာဏ်စမ်း",
-        "Custom AI Quiz Result": "စိတ်ကြိုက် AI ဉာဏ်စမ်းရလဒ်"
+        "IQNOVA | Player Setup": "IQNOVA | ကစားသူပြင်ဆင်မှု",
+        "IQNOVA | Quiz": "IQNOVA | ဉာဏ်စမ်း",
+        "IQNOVA | Quiz Result": "IQNOVA | ဉာဏ်စမ်းရလဒ်",
+        "IQNOVA | Leaderboard": "IQNOVA | အမှတ်စာရင်း",
+        "IQNOVA | Multiplayer": "IQNOVA | အများနှင့်ကစားရန်",
+        "IQNOVA | Multiplayer Quiz": "IQNOVA | အများနှင့်ကစားသည့် ဉာဏ်စမ်း",
+        "IQNOVA | Multiplayer Results": "IQNOVA | အများကစားရလဒ်များ",
+        "IQNOVA | Multiplayer Waiting Room": "IQNOVA | အများကစား စောင့်ဆိုင်းခန်း",
+        "IQNOVA | Custom Quiz Studio": "IQNOVA | စိတ်ကြိုက်ဉာဏ်စမ်းဖန်တီးရန်",
+        "IQNOVA | Custom AI Quiz": "IQNOVA | စိတ်ကြိုက် AI ဉာဏ်စမ်း",
+        "IQNOVA | Custom AI Quiz Result": "IQNOVA | စိတ်ကြိုက် AI ဉာဏ်စမ်းရလဒ်"
     };
 
     let language = sessionStorage.getItem(languageKey) === "my" ? "my" : "en";
@@ -588,10 +588,27 @@ public final class LanguageSupport {
             });
         }
 
-        if (language === "my") {
-            const style = document.createElement("style");
-            style.textContent =
-                'html[lang="my"] body, html[lang="my"] button, html[lang="my"] input, html[lang="my"] select, html[lang="my"] textarea { font-family: "Noto Serif Myanmar", "Myanmar Text", serif !important; }';
+        let style = document.getElementById("iqnova-font-support");
+        if (!style) {
+            style = document.createElement("style");
+            style.id = "iqnova-font-support";
+            style.textContent = `
+                body, button, input, select, textarea {
+                    font-family: Inter, "Noto Sans Myanmar", "Myanmar Text",
+                        "Myanmar3", Arial, sans-serif !important;
+                }
+                html[lang="my"] body,
+                html[lang="my"] button,
+                html[lang="my"] input,
+                html[lang="my"] select,
+                html[lang="my"] textarea {
+                    font-family: "Noto Sans Myanmar", "Myanmar Text",
+                        "Myanmar3", sans-serif !important;
+                }
+                html[lang="my"] body {
+                    line-height: 1.7;
+                }
+            `;
             document.head.appendChild(style);
         }
         translateTree(document.body);

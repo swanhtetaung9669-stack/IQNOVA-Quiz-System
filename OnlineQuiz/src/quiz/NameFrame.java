@@ -8,8 +8,8 @@ import java.util.List;
 public class NameFrame extends JFrame {
 
     private final Color BACKGROUND = new Color(15, 23, 42);
-    private final Color BUTTON = new Color(99, 102, 241);
-    private final Color BUTTON_HOVER = new Color(79, 82, 220);
+    private final Color BUTTON = new Color(8, 145, 178);
+    private final Color BUTTON_HOVER = new Color(14, 116, 144);
     private final Color BACK_BUTTON = new Color(71, 85, 105);
     private final Color BACK_BUTTON_HOVER = new Color(51, 65, 85);
     private final Color TEXT = new Color(248, 250, 252);
@@ -25,7 +25,8 @@ public class NameFrame extends JFrame {
 
     public NameFrame() {
 
-        setTitle("Online Quiz Game - Player Setup");
+        setTitle("IQNOVA | Player Setup");
+        IQNOVABranding.applyWindowIcon(this);
         setSize(600, 570);
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -55,10 +56,10 @@ public class NameFrame extends JFrame {
 
         headerPanel.setBackground(BACKGROUND);
 
-        JLabel smallTitle = new JLabel("ONLINE QUIZ");
+        JLabel smallTitle = new JLabel("IQNOVA");
 
         smallTitle.setFont(
-                new Font("Arial", Font.BOLD, 14)
+                new Font("Inter", Font.BOLD, 14)
         );
 
         smallTitle.setForeground(SECONDARY_TEXT);
@@ -67,7 +68,7 @@ public class NameFrame extends JFrame {
         JLabel title = new JLabel("Choose Your Challenge!");
 
         title.setFont(
-                new Font("Arial", Font.BOLD, 28)
+                new Font("Inter", Font.BOLD, 28)
         );
 
         title.setForeground(TEXT);
@@ -78,7 +79,7 @@ public class NameFrame extends JFrame {
         );
 
         subtitle.setFont(
-                new Font("Arial", Font.PLAIN, 13)
+                new Font("Inter", Font.PLAIN, 13)
         );
 
         subtitle.setForeground(SECONDARY_TEXT);
@@ -184,7 +185,7 @@ public class NameFrame extends JFrame {
         );
 
         footer.setFont(
-                new Font("Arial", Font.PLAIN, 12)
+                new Font("Inter", Font.PLAIN, 12)
         );
 
         footer.setForeground(SECONDARY_TEXT);
@@ -371,7 +372,7 @@ public class NameFrame extends JFrame {
         JLabel label = new JLabel(text);
 
         label.setFont(
-                new Font("Arial", Font.BOLD, 13)
+                new Font("Inter", Font.BOLD, 13)
         );
 
         label.setForeground(SECONDARY_TEXT);
@@ -394,7 +395,7 @@ public class NameFrame extends JFrame {
     private void styleInput(JTextField field) {
 
         field.setFont(
-                new Font("Arial", Font.PLAIN, 16)
+                new Font("Inter", Font.PLAIN, 16)
         );
 
         field.setForeground(TEXT);
@@ -433,7 +434,7 @@ public class NameFrame extends JFrame {
             JComboBox<String> combo) {
 
         combo.setFont(
-                new Font("Arial", Font.PLAIN, 15)
+                new Font("Inter", Font.PLAIN, 15)
         );
 
         combo.setForeground(TEXT);
@@ -479,7 +480,7 @@ public class NameFrame extends JFrame {
         );
 
         button.setFont(
-                new Font("Arial", Font.BOLD, 16)
+                new Font("Inter", Font.BOLD, 16)
         );
 
         button.setForeground(TEXT);
@@ -542,7 +543,7 @@ public class NameFrame extends JFrame {
         );
 
         button.setFont(
-                new Font("Arial", Font.BOLD, 14)
+                new Font("Inter", Font.BOLD, 14)
         );
 
         button.setForeground(TEXT);
@@ -600,7 +601,7 @@ public static String getHtml() {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Player Setup - Online Quiz</title>
+<title>IQNOVA | Player Setup</title>
 
 <style>
 
@@ -627,7 +628,7 @@ body {
         radial-gradient(circle at 85% 75%, rgba(59, 130, 246, 0.13), transparent 35%),
         var(--background);
     color: var(--text);
-    font-family: Arial, sans-serif;
+    font-family: Inter, Arial, sans-serif;
     display: flex;
     flex-direction: column;
     overflow-x: hidden;
@@ -1361,7 +1362,7 @@ footer {
 <header>
 
     <div class="small-title">
-        ONLINE QUIZ
+        Single Player Mode
     </div>
 
     <h1>

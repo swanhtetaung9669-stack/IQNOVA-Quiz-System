@@ -12,7 +12,7 @@ public class MultiplayerResultFrame {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Multiplayer Results</title>
+<title>IQNOVA | Multiplayer Results</title>
 
 <style>
 

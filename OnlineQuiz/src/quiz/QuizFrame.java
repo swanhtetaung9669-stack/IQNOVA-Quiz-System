@@ -148,7 +148,8 @@ public class QuizFrame extends JFrame {
         // FRAME SETTINGS
         // =================================================
 
-        setTitle("Online Quiz Game - " + playerName);
+        setTitle("IQNOVA | " + playerName);
+        IQNOVABranding.applyWindowIcon(this);
 
         setSize(850, 650);
         setMinimumSize(new Dimension(750, 600));
@@ -200,7 +201,7 @@ public class QuizFrame extends JFrame {
         );
 
         lblWelcome.setFont(
-                new Font("Arial", Font.BOLD, 21)
+                new Font("Inter", Font.BOLD, 21)
         );
 
         lblWelcome.setForeground(TEXT);
@@ -210,7 +211,7 @@ public class QuizFrame extends JFrame {
         );
 
         lblCategory.setFont(
-                new Font("Arial", Font.PLAIN, 12)
+                new Font("Inter", Font.PLAIN, 12)
         );
 
         lblCategory.setForeground(SECONDARY_TEXT);
@@ -233,7 +234,7 @@ public class QuizFrame extends JFrame {
         );
 
         timerTitle.setFont(
-                new Font("Arial", Font.BOLD, 11)
+                new Font("Inter", Font.BOLD, 11)
         );
 
         timerTitle.setForeground(SECONDARY_TEXT);
@@ -244,7 +245,7 @@ public class QuizFrame extends JFrame {
         );
 
         lblTimer.setFont(
-                new Font("Arial", Font.BOLD, 20)
+                new Font("Inter", Font.BOLD, 20)
         );
 
         lblTimer.setForeground(SUCCESS);
@@ -266,7 +267,7 @@ public class QuizFrame extends JFrame {
         );
 
         scoreTitle.setFont(
-                new Font("Arial", Font.BOLD, 11)
+                new Font("Inter", Font.BOLD, 11)
         );
 
         scoreTitle.setForeground(SECONDARY_TEXT);
@@ -277,7 +278,7 @@ public class QuizFrame extends JFrame {
         );
 
         lblScore.setFont(
-                new Font("Arial", Font.BOLD, 20)
+                new Font("Inter", Font.BOLD, 20)
         );
 
         lblScore.setForeground(TEXT);
@@ -336,7 +337,7 @@ public class QuizFrame extends JFrame {
         );
 
         lblProgress.setFont(
-                new Font("Arial", Font.BOLD, 13)
+                new Font("Inter", Font.BOLD, 13)
         );
 
         lblProgress.setForeground(
@@ -349,7 +350,7 @@ public class QuizFrame extends JFrame {
         );
 
         lblDifficulty.setFont(
-                new Font("Arial", Font.BOLD, 15)
+                new Font("Inter", Font.BOLD, 15)
         );
 
         lblDifficulty.setForeground(
@@ -436,7 +437,7 @@ public class QuizFrame extends JFrame {
         );
 
         lblQuestion.setFont(
-                new Font("Arial", Font.BOLD, 25)
+                new Font("Inter", Font.BOLD, 25)
         );
 
         lblQuestion.setForeground(TEXT);
@@ -514,7 +515,7 @@ public class QuizFrame extends JFrame {
         );
 
         next.setFont(
-                new Font("Arial", Font.BOLD, 16)
+                new Font("Inter", Font.BOLD, 16)
         );
 
         next.setForeground(Color.WHITE);
@@ -629,7 +630,7 @@ public class QuizFrame extends JFrame {
         );
 
         button.setFont(
-                new Font("Arial", Font.PLAIN, 16)
+                new Font("Inter", Font.PLAIN, 16)
         );
 
         button.setForeground(TEXT);
@@ -717,7 +718,7 @@ public class QuizFrame extends JFrame {
             selectedButton.setForeground(Color.WHITE);
 
             selectedButton.setFont(
-                    new Font("Arial", Font.BOLD, 16)
+                    new Font("Inter", Font.BOLD, 16)
             );
         }
     }
@@ -732,7 +733,7 @@ public class QuizFrame extends JFrame {
         button.setForeground(TEXT);
 
         button.setFont(
-                new Font("Arial", Font.PLAIN, 16)
+                new Font("Inter", Font.PLAIN, 16)
         );
     }
 
@@ -1101,7 +1102,7 @@ public static String getHtml() {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Online Quiz</title>
+<title>IQNOVA | Quiz</title>
 
 <style>
 
@@ -1114,7 +1115,7 @@ public static String getHtml() {
 body {
     min-height: 100vh;
     padding: 25px 18px;
-    font-family: Arial, sans-serif;
+    font-family: Inter, Arial, sans-serif;
     color: #f8fafc;
     background:
         radial-gradient(circle at 15% 10%, rgba(124,58,237,0.18), transparent 35%),
