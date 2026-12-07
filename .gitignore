@@ -4,3 +4,32 @@
 /OnlineQuiz/bin/
 /OnlineQuiz/hs_err_pid*.log
 /OnlineQuiz/replay_pid*.log
+# Eclipse workspace
+/.metadata/
+.settings/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Configuration files containing credentials
+config.properties
+secrets.properties
+credentials.properties
+
+# Java compiled files
+*.class
+/OnlineQuiz/bin/
+
+# Java crash and replay logs
+/OnlineQuiz/hs_err_pid*.log
+/OnlineQuiz/replay_pid*.log
+
+# General logs
+*.log
+logs/
+
+# Database backups
+*.sql.gz
+*.bak
